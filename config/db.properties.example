@@ -1,0 +1,5 @@
+# Neon PostgreSQL connection
+# Copy this file to config/db.properties and set the local password.
+db.url=jdbc:postgresql://<host>/<database>?sslmode=require
+db.user=<username>
+db.password=<password>
